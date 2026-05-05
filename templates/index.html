@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template</title>
+       <link rel="stylesheet" href="{% static 'rides/css/style.css' %}">
+</head>
+<body>
+    <h1>Welcome to the Ride Management System</h1>
+   
+<img src="{% static 'rides/images/download.jpeg' %}" alt="django image" width="200">
+ <p>Hello, {{ name }}!</p>
+    <h2></h2>{{ page_title }}</h2>
+<script src="{% static 'rides/js/script.js' %}"></script>
+</body>
+
+</html>

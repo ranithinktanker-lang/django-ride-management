@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Driver List</title>
+       <link rel="stylesheet" href="{% static 'rides/css/style.css' %}">
+</head>
+<body>
+
+<h1>Driver List</h1>
+
+{% if drivers %}
+    <ul>
+        {% for driver in drivers %}
+            <li>
+               <i>Name: {{ driver.name }}</i> <br>
+               <i>Phone: {{ driver.phone_number }}</i>
+            </li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>No drivers found</p>
+{% endif %}
+
+</body>
+</html>

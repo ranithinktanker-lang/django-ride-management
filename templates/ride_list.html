@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Rides</title>
+</head>
+<body>
+    <h1>Available Rides</h1>
+    
+    <ul>
+        {% for ride in rides %}
+            <li>
+                <strong>Driver:</strong> {{ ride.driver.name }} <br>
+                <strong>Route:</strong> {{ ride.pickup_location }} to {{ ride.dropoff_location }} <br>
+                <strong>Fare:</strong> ₹{{ ride.fare }}
+            </li>
+            <br>
+        {% empty %}
+            <li>No rides available right now.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
